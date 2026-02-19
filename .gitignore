@@ -1,0 +1,73 @@
+# ============================
+# Environment Files
+# ============================
+.env
+
+# ============================
+# Java Compiled Files
+# ============================
+*.class
+*.jar
+*.war
+*.ear
+
+# ============================
+# Build Folders
+# ============================
+/bin/
+/build/
+/dist/
+/out/
+/target/
+
+# ============================
+# IDE Files
+# ============================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+/nbproject/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# ============================
+# OS Files
+# ============================
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Mac
+.DS_Store
+
+# ============================
+# Logs & Temp
+# ============================
+*.log
+*.tmp
+*.temp
+
+# ============================
+# Database Backup Files
+# ============================
+*.sql
+*.db
+
+# ============================
+# Local Config
+# ============================
+config.properties
